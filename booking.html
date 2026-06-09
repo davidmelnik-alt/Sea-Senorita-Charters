@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plan a Trip | Sea Señorita Charters</title>
+    <meta name="description" content="Plan a half-day, 3/4-day, or full-day Sea Señorita Charters fishing trip with Captain Casey Yaworski in Tavernier, Florida.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23071922'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='22' font-family='Georgia' fill='%2330d7cf'%3ESS%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header scrolled" id="top">
+      <a class="brand" href="index.html" aria-label="Sea Señorita Charters home">
+        <span class="brand-mark">SS</span>
+        <span>
+          <strong>Sea Señorita Charters</strong>
+          <small>Tavernier &middot; Florida Keys</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#trips">Trips</a>
+        <a href="index.html#captain">Captain</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="phone-link" href="contact.html">Contact Casey</a>
+        <a class="button button-small" href="#booking-form">Trip Options</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="booking-hero">
+        <img src="assets/official/official-11.webp" alt="Sea Señorita Charters boat in clear Florida Keys water">
+        <div class="hero-overlay"></div>
+        <div class="booking-hero-content">
+          <span class="section-kicker">Sea Señorita Charters</span>
+          <h1>Choose your Florida Keys fishing trip.</h1>
+          <p>The official site lists half-day, 3/4-day, and full-day charters. Contact Casey for dates and times.</p>
+        </div>
+      </section>
+
+      <section class="booking-layout page-section" id="booking-form">
+        <form class="booking-form" action="contact.html#contact-form" method="get">
+          <div class="form-heading">
+            <span class="section-kicker">Trip request guide</span>
+            <h2>Plan before you contact.</h2>
+            <p>Use this page to organize the details a charter guest naturally needs. The submit button continues to the official Sea Señorita contact page.</p>
+          </div>
+
+          <label>
+            Trip Type
+            <select name="Trip type" required>
+              <option value="">Select a trip</option>
+              <option>Half-Day Trip</option>
+              <option>3/4-Day Trip</option>
+              <option>Full-Day Trip</option>
+              <option>Ask Captain Casey to recommend</option>
+            </select>
+          </label>
+
+          <div class="form-row">
+            <label>
+              Preferred Date
+              <input type="date" name="Preferred date" required>
+            </label>
+            <label>
+              Trip Focus
+              <select name="Trip focus" required>
+                <option value="">Select focus</option>
+                <option>Offshore fishing</option>
+                <option>Wreck / reef fishing</option>
+                <option>Sailfish</option>
+                <option>Wahoo</option>
+                <option>Mahi</option>
+                <option>Kingfish</option>
+                <option>Grouper</option>
+                <option>Whatever is fishing best</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Anglers
+              <input type="number" name="Anglers" min="1" placeholder="Number of anglers">
+            </label>
+            <label>
+              Experience Level
+              <select name="Experience level">
+                <option>Mixed group</option>
+                <option>First time / beginner</option>
+                <option>Comfortable anglers</option>
+                <option>Experienced anglers</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Notes for Captain Casey
+            <textarea name="Notes" rows="5" placeholder="Dates, target fish, kids in the group, food plans, or anything else to discuss through the official contact page."></textarea>
+          </label>
+
+          <div class="booking-actions">
+            <button class="button" type="submit">Continue to Official Contact</button>
+            <a class="button ghost dark-ghost" href="https://www.seasenoritacharters.com/services" target="_blank" rel="noreferrer">Official Services</a>
+          </div>
+        </form>
+
+        <aside class="booking-sidebar">
+          <div class="sidebar-card">
+            <span class="section-kicker">Official booking note</span>
+            <h2>Call or email for dates and times.</h2>
+          <p>The Sea Señorita services page uses this instruction for each trip type. Since the official contact page does not publish a real phone or email, this site keeps guests in this trip-planning flow.</p>
+            <a class="button" href="contact.html">Contact Casey</a>
+          </div>
+
+          <div class="sidebar-card light">
+            <h3>Official amenities</h3>
+            <ul class="check-list one-col">
+              <li>Fishing license</li>
+              <li>Live bait</li>
+              <li>You keep catch</li>
+              <li>Catch cleaning and filleting</li>
+              <li>Child friendly</li>
+              <li>Ice box</li>
+              <li>Rods, reels, and tackle</li>
+            </ul>
+          </div>
+
+          <a class="booking-map" href="https://www.google.com/maps/search/?api=1&query=Sea%20Se%C3%B1orita%20Charters%20Tavernier%20Florida" target="_blank" rel="noreferrer" aria-label="Open Sea Señorita Charters on Google Maps">
+            <span class="map-pin"></span>
+            <strong>Tavernier</strong>
+            <small>Florida Keys</small>
+          </a>
+        </aside>
+      </section>
+
+      <section class="dark-section booking-options">
+        <div class="section-heading">
+          <span class="section-kicker">Before you go</span>
+          <h2>What the official site tells guests to bring.</h2>
+          <p>Make sure to bring and wear proper clothing, a hat, and sunscreen, and bring a snack.</p>
+        </div>
+        <div class="trip-grid">
+          <article class="trip-card">
+            <span>Option 01</span>
+            <h3>Half-Day</h3>
+            <p>Call or email for dates and times through the official Sea Señorita contact page.</p>
+          </article>
+          <article class="trip-card featured">
+            <span>Option 02</span>
+            <h3>3/4-Day</h3>
+            <p>Call or email for dates and times through the official Sea Señorita contact page.</p>
+          </article>
+          <article class="trip-card">
+            <span>Option 03</span>
+            <h3>Full-Day</h3>
+            <p>Call or email for dates and times through the official Sea Señorita contact page.</p>
+          </article>
+          <article class="trip-card">
+            <span>Boat</span>
+            <h3>32' SeaVee</h3>
+            <p>Powered by Cummins diesel, with GPS, fish-finder, ice box, and tackle listed by the official site.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark">SS</span>
+          <span>
+            <strong>Sea Señorita Charters</strong>
+            <small>Tavernier &middot; Florida Keys</small>
+          </span>
+        </a>
+        <p>Half-day, 3/4-day, and full-day offshore, wreck, and reef fishing charters in the Florida Keys.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="index.html#trips">Trips</a>
+        <a href="index.html#captain">Captain</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <strong>Sea Señorita Charters</strong>
+        <span>Tavernier, Florida<br>United States</span>
+        <a href="contact.html">Contact Casey</a>
+      </div>
+    </footer>
+
+    <a class="floating-book" href="contact.html">Contact Casey</a>
+    <script src="script.js"></script>
+  </body>
+</html>
